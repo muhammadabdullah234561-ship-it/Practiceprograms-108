@@ -1,0 +1,7 @@
+Roll: 12
+Name: 12
+Dept: 12
+Attendance: 12
+Average: 12
+Grade: F
+---------------------
